@@ -1,0 +1,140 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Fontes personalizadas */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Estilos personalizados */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F9F2DC;
+}
+
+.font-montserrat {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Padrão de fundo com ícones */
+.bg-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23e5f5f4' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Animações suaves */
+.transition-smooth {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effects */
+.hover-lift:hover {
+    transform: translateY(-2px);
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+/* Gradientes personalizados */
+.gradient-turisthermas {
+    background: linear-gradient(135deg, #00706E 0%, #2EB8B5 100%);
+}
+
+/* Botões personalizados */
+.btn-primary {
+    @apply text-white px-6 py-3 rounded-2xl font-medium transition-smooth;
+    background-color: #00706E;
+}
+
+.btn-primary:hover {
+    background-color: #2EB8B5;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    @apply text-white px-6 py-3 rounded-2xl font-medium transition-smooth;
+    background-color: #FA6F29;
+}
+
+.btn-secondary:hover {
+    background-color: #e55a1f;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    @apply border-2 px-6 py-3 rounded-2xl font-medium transition-smooth;
+    border-color: #FA6F29;
+    color: #FA6F29;
+}
+
+.btn-outline:hover {
+    background-color: #FA6F29;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Cards personalizados */
+.card {
+    @apply bg-white rounded-2xl shadow-md transition-smooth overflow-hidden;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-image {
+    @apply w-full h-48 object-cover;
+}
+
+/* Swiper customizations */
+.swiper-pagination-bullet {
+    background-color: #FA6F29;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #00706E;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #00706E;
+}
+
+/* FAQ Accordion */
+.accordion-item {
+    @apply border-b border-gray-200;
+}
+
+.accordion-button {
+    @apply w-full text-left p-4 text-white rounded-lg mb-2 transition-smooth;
+    background-color: #00706E;
+}
+
+.accordion-button:hover {
+    background-color: #2EB8B5;
+}
+
+.accordion-content {
+    @apply p-4 bg-white rounded-lg mb-2;
+}
+
+/* WhatsApp flutuante */
+.whatsapp-float {
+    @apply fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg transition-smooth;
+}
+
+.whatsapp-float:hover {
+    @apply bg-green-600;
+    transform: scale(1.1);
+}
+
+/* Header fixo */
+.header-fixed {
+    @apply fixed top-0 left-0 right-0 z-40 shadow-md;
+    background-color: #00706E;
+}
+
+/* Loading spinner */
+.spinner {
+    @apply animate-spin rounded-full h-8 w-8 border-b-2;
+    border-color: #00706E;
+}
